@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f3;
+  margin: 0; padding: 0;
+}
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.2);
+}
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+button {
+  cursor: pointer;
+}
+.error {
+  color: red;
+  margin-top: 10px;
+}
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+.day-card {
+  background: #f0f6ff;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+}
+.day-card img {
+  width: 60px;
+}
